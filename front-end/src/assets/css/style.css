@@ -1,0 +1,18 @@
+@import url("https://db.onlinewebfonts.com/c/4695a236a4ddea54f5098d0f6aef06a6?family=Morabba");
+@import "tailwindcss";
+
+body {
+  background-color: #e5e7eb;
+}
+
+@theme {
+    --font-morabba: "Morabba", sans-serif; 
+  }
+
+.input {
+  @apply w-full bg-gray-200 px-4 py-2 rounded-lg placeholder:text-sm placeholder:text-gray-500
+}
+
+.button {
+  @apply bg-blue-900 text-white rounded-xl hover:bg-blue-950 duration-200 cursor-pointer
+}
