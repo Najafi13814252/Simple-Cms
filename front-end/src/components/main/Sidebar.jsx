@@ -9,9 +9,7 @@ const SideBar = () => {
         { id: 1, title: 'صفحه اصلی', icon: 'solar:home-smile-outline', source: '/' },
         { id: 2, title: 'محصولات', icon: 'solar:cart-large-linear', source: '/products' },
         { id: 3, title: 'کامنت‌ها', icon: 'solar:letter-linear', source: '/comments' },
-        { id: 4, title: 'کاربران', icon: 'solar:users-group-two-rounded-outline', source: '/users' },
-        { id: 5, title: 'سفارشات', icon: 'solar:cart-5-outline', source: '/orders' },
-        { id: 6, title: 'تخفیف‌ها', icon: 'solar:ticket-sale-outline', source: '/discounts' }
+        { id: 4, title: 'کاربران', icon: 'solar:users-group-two-rounded-outline', source: '/users' }
     ])
 
     return (

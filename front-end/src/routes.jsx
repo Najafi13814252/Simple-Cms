@@ -1,17 +1,13 @@
 import Home from "./components/Home"
 import Products from "./components/products/Products"
-import Comments from "./components/Comments"
-import Users from "./components/Users"
-import Orders from "./components/Orders"
-import Discounts from "./components/Discounts"
+import Comments from "./components/comments/Comments"
+import Users from "./components/users/Users"
 
 let routes = [
     { path: '/', element: <Home /> },
     { path: '/products', element: <Products /> },
     { path: '/comments', element: <Comments /> },
-    { path: '/users', element: <Users /> },
-    { path: '/orders', element: <Orders /> },
-    { path: '/discounts', element: <Discounts /> },
+    { path: '/users', element: <Users /> }
 ]
 
 export default routes

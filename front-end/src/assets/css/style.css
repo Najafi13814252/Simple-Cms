@@ -1,4 +1,4 @@
-@import url("https://db.onlinewebfonts.com/c/4695a236a4ddea54f5098d0f6aef06a6?family=Morabba");
+@import url("https://db.onlinewebfonts.com/c/34c42109601e4274d34afc2837848e59?family=dana+bold");
 @import "tailwindcss";
 
 body {
@@ -6,7 +6,7 @@ body {
 }
 
 @theme {
-    --font-morabba: "Morabba", sans-serif; 
+    --font-dana: "dana bold", sans-serif; 
   }
 
 .input {

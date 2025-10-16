@@ -9,9 +9,9 @@ const App = () => {
 
   return (
     <>
-      <div className="font-morabba flex items-start">
+      <div className="font-dana flex items-start">
         <SideBar />
-        <div className="mx-4 my-3 w-full mr-64">
+        <div className="mx-4 my-3 w-full mr-[17.5rem]">
           <Header />
           { router }
         </div>

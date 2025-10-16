@@ -1,23 +1,28 @@
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import AddNewProduct from "./AddNewProduct";
 import ProductsTable from "./ProductsTable";
 import ErrorBox from "../ErrorBox";
 
 const Products = () => {
 
-    const [products] = useState([
-        {id: 1, name: 'اپل واچ', image: 'apple-watch.png', price: 123000000, number: 12},
-        {id: 2, name: 'مک', image: 'imac.png', price: 56000000, number: 8},
-        {id: 3, name: 'آیفون 12', image: 'iphone-12.png', price: 96000000, number: 17}
-    ])
+    const [allProducts, setAllProducts] = useState([])
 
-    return ( 
+    useEffect(() => {
+        getAllProducts()
+    }, [])
+
+    const getAllProducts = () => {
+        fetch('http://localhost:3000/api/products/')
+            .then(res => res.json())
+            .then(data => setAllProducts(data))
+    }
+
+    return (
         <>
-            <AddNewProduct />
-            <ErrorBox msg="محصولی"/>
-            <ProductsTable products={products}/>
+            <AddNewProduct getAllProducts={getAllProducts}/>
+            {allProducts.length ? (<ProductsTable products={allProducts} getAllProducts={getAllProducts} />) : (<ErrorBox msg="محصولی" />)}
         </>
-     );
+    );
 }
- 
+
 export default Products;
